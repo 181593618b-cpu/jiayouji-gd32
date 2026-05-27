@@ -1,0 +1,18 @@
+{ 
+    // 设置文件默认编码
+    "files.encoding": "gbk",
+    // 打开文件时自动按照指定编码解析（优先匹配）
+    "files.autoGuessEncoding": false,
+    // 针对.c/.h文件的专属编码设置（优先级高于全局）
+    "[c]": {
+        "files.encoding": "gbk"
+    },
+    "[cpp]": {
+        "files.encoding": "gbk"
+    },
+    "[h]": {
+        "files.encoding": "gbk"
+    },
+    // 保存文件时强制使用指定编码（避免乱码）
+    "files.encodingForWrite": "gbk"
+}
