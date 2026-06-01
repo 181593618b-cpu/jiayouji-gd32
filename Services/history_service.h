@@ -4,7 +4,7 @@
 #include <stdint.h>
 #include "flash_store.h"
 
-extern FuelRecord_t history_db[10];
+extern FuelRecord_t history_db[FLASH_HISTORY_RECORD_NUM];
 extern uint32_t db_write_idx;
 extern uint32_t db_count;
 

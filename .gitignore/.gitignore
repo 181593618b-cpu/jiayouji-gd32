@@ -1,0 +1,24 @@
+# Keil build output
+Objects/
+Listings/
+Debug/
+Output/
+
+# Compiled files
+*.o
+*.d
+*.axf
+*.hex
+*.bin
+*.map
+*.lst
+*.crf
+*.dep
+
+# Temporary files
+*.bak
+*.tmp
+*.log
+
+# VS Code local settings
+.vscode/

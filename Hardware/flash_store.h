@@ -1,32 +1,37 @@
 #ifndef __FLASH_STORE_H__
 #define __FLASH_STORE_H__
 
+#include <stdint.h>
 #include "gd32f30x.h"
 
-/* ================= 配置区域 ================= */
-/* 假设使用 256KB 容量的芯片，最后一页地址 0x0803F800 */
-/* 如果是 C8T6 (64KB)，改为 0x0800FC00 */
-#define FLASH_SAVE_ADDR  0x0803F800  
+#define FLASH_HISTORY_RECORD_NUM    100U
 
-#define MAGIC_NUMBER     0xA5A55A5A  // 用于标记 Flash 里是否有有效数据
-
-/* 记录结构体 (和 main.c 保持一致) */
 typedef struct {
-    uint8_t  hour;
-    uint8_t  min;
-    double   amount;
-    double   volume;
+    uint8_t hour;
+    uint8_t min;
+    double amount;
+    double volume;
 } FuelRecord_t;
 
-/* 存储管理结构体 (包含索引和数据) */
 typedef struct {
-    uint32_t magic;       // 有效标志
-    uint32_t write_idx;   // 当前写到第几个了
-    uint32_t count;       // 当前存了多少条
-    FuelRecord_t records[10]; // 数据数组
+    uint32_t write_idx;
+    uint32_t count;
+    FuelRecord_t records[FLASH_HISTORY_RECORD_NUM];
 } FuelStore_t;
 
-/* 函数声明 */
+typedef enum {
+    FLASH_STORE_OK = 0,
+    FLASH_STORE_ERROR_PARAM,
+    FLASH_STORE_ERROR_INIT,
+    FLASH_STORE_ERROR_FLASH,
+    FLASH_STORE_ERROR_FULL,
+    FLASH_STORE_ERROR_EMPTY,
+    FLASH_STORE_ERROR_MUTEX
+} FlashStoreStatus_t;
+
+FlashStoreStatus_t Flash_Store_Init(void);
+FlashStoreStatus_t Flash_GetLastStatus(void);
+uint8_t Flash_History_IsFull(void);
 void Flash_Write_History(uint32_t idx, uint32_t cnt, FuelRecord_t *arr);
 void Flash_Load_History(uint32_t *idx, uint32_t *cnt, FuelRecord_t *arr);
 

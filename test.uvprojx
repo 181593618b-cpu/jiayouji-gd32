@@ -425,6 +425,16 @@
               <FileType>1</FileType>
               <FilePath>.\BSP\board.c</FilePath>
             </File>
+            <File>
+              <FileName>bsp_spi_flash.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>.\BSP\bsp_spi_flash.c</FilePath>
+            </File>
+            <File>
+              <FileName>bsp_spi_flash.h</FileName>
+              <FileType>5</FileType>
+              <FilePath>.\BSP\bsp_spi_flash.h</FilePath>
+            </File>
           </Files>
         </Group>
         <Group>
@@ -684,6 +694,16 @@
               <FileName>state_machine.c</FileName>
               <FileType>1</FileType>
               <FilePath>.\Services\state_machine.c</FilePath>
+            </File>
+            <File>
+              <FileName>ext_flash_store.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>.\Services\ext_flash_store.c</FilePath>
+            </File>
+            <File>
+              <FileName>ext_flash_store.h</FileName>
+              <FileType>5</FileType>
+              <FilePath>.\Services\ext_flash_store.h</FilePath>
             </File>
           </Files>
         </Group>

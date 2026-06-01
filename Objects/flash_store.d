@@ -1,8 +1,8 @@
 .\objects\flash_store.o: Hardware\flash_store.c
 .\objects\flash_store.o: Hardware\flash_store.h
+.\objects\flash_store.o: D:\Keil5\ARM\ARMCC\Bin\..\include\stdint.h
 .\objects\flash_store.o: .\Firmware\CMSIS\GD\GD32F30x\Include\gd32f30x.h
 .\objects\flash_store.o: .\Firmware\CMSIS\core_cm4.h
-.\objects\flash_store.o: D:\Keil5\ARM\ARMCC\Bin\..\include\stdint.h
 .\objects\flash_store.o: .\Firmware\CMSIS\core_cmInstr.h
 .\objects\flash_store.o: .\Firmware\CMSIS\core_cmFunc.h
 .\objects\flash_store.o: .\Firmware\CMSIS\core_cm4_simd.h
@@ -33,4 +33,16 @@
 .\objects\flash_store.o: .\Firmware\GD32F30x_standard_peripheral\Include\gd32f30x_misc.h
 .\objects\flash_store.o: .\Firmware\GD32F30x_standard_peripheral\Include\gd32f30x_enet.h
 .\objects\flash_store.o: .\Firmware\GD32F30x_standard_peripheral\Include\gd32f30x_exmc.h
+.\objects\flash_store.o: .\Services\ext_flash_store.h
+.\objects\flash_store.o: .\Services\fueling_service.h
+.\objects\flash_store.o: .\FreeRtos\inc\FreeRTOS.h
+.\objects\flash_store.o: D:\Keil5\ARM\ARMCC\Bin\..\include\stddef.h
+.\objects\flash_store.o: .\FreeRtos\FreeRTOSConfig.h
+.\objects\flash_store.o: .\FreeRtos\inc\projdefs.h
+.\objects\flash_store.o: .\FreeRtos\inc\portable.h
+.\objects\flash_store.o: .\FreeRtos\inc\deprecated_definitions.h
+.\objects\flash_store.o: .\FreeRtos\port\RVDS\ARM_CM4F\portmacro.h
+.\objects\flash_store.o: .\FreeRtos\inc\mpu_wrappers.h
+.\objects\flash_store.o: .\FreeRtos\inc\task.h
+.\objects\flash_store.o: .\FreeRtos\inc\list.h
 .\objects\flash_store.o: D:\Keil5\ARM\ARMCC\Bin\..\include\string.h
